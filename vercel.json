@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/((?!_next/|api/|static/).*)", "destination": "/api/index.js" }
+  ]
+}
